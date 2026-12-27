@@ -70,6 +70,25 @@ export const projects = [
   },
   {
     index: '02',
+    id: 'skypulse-weather',
+    title: 'SkyPulse — Live Weather Forecasting Platform',
+    year: '2026',
+    period: '2026',
+    kind: 'Full-Stack & AI',
+    summary:
+      'A full-stack weather platform built with Java, Spring Boot, PostgreSQL, and React.js with live forecasts, AQI, hourly charts, and saved cities.',
+    details: [
+      'Built a Spring Boot REST API integrating Open-Meteo Forecast, Geocoding, and Air Quality APIs with typed Java record DTOs, global error handling, and a 10-minute TTL cache.',
+      'Persisted favorite cities (with coordinate deduplication) and recent search history in PostgreSQL using Spring Data JPA, plus an optional H2 profile for quick demos.',
+      'Designed a responsive React + Vite + Recharts UI featuring city autocomplete, GPS location lookup, °C/°F & dark/light toggles, sunrise/sunset arc, 24h interactive charts, and 7-day range bars.',
+      'Exposed full atmospheric metrics including humidity, dew point (Magnus formula), wind gusts & direction, pressure, visibility, UV index, precipitation, cloud cover, and PM2.5/PM10/O₃ AQI.',
+    ],
+    stack: ['Java 21+', 'Spring Boot', 'PostgreSQL', 'Spring Data JPA', 'React.js', 'Vite', 'Recharts', 'Open-Meteo API'],
+    githubUrl: 'https://github.com/aryandewangan881-bit/weather-forecast-app',
+    note: 'Source on GitHub',
+  },
+  {
+    index: '03',
     id: 'steam-sentiment-analyzer',
     title: 'Steam Game Review Sentiment Analyzer',
     year: '2025',
@@ -88,7 +107,7 @@ export const projects = [
     note: 'Source on GitHub',
   },
   {
-    index: '03',
+    index: '04',
     id: 'medconnect',
     title: 'MedConnect Backend API',
     year: '2026',
@@ -107,7 +126,7 @@ export const projects = [
     note: 'Source on GitHub',
   },
   {
-    index: '04',
+    index: '05',
     id: 'budget-estimator',
     title: 'Budget Estimator Web App',
     year: '2023',
@@ -125,7 +144,7 @@ export const projects = [
     note: 'Academic project',
   },
   {
-    index: '05',
+    index: '06',
     id: 'flappy-bird-pygame',
     title: 'Flappy Bird (Pygame)',
     year: '2026',
