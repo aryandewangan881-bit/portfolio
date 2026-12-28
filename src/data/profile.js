@@ -85,7 +85,8 @@ export const projects = [
     ],
     stack: ['Java 21+', 'Spring Boot', 'PostgreSQL', 'Spring Data JPA', 'React.js', 'Vite', 'Recharts', 'Open-Meteo API'],
     githubUrl: 'https://github.com/aryandewangan881-bit/weather-forecast-app',
-    note: 'Source on GitHub',
+    liveUrl: 'https://aryandewangan881-bit.github.io/weather-forecast-app/',
+    note: 'Live on GitHub Pages',
   },
   {
     index: '03',

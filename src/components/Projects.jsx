@@ -65,6 +65,17 @@ export default function Projects() {
                 </div>
 
                 <div className="project-links">
+                  {project.liveUrl && (
+                    <a
+                      href={project.liveUrl}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="text-link"
+                    >
+                      Live demo
+                      <ArrowUpRight size={14} />
+                    </a>
+                  )}
                   {project.githubUrl && (
                     <a
                       href={project.githubUrl}
@@ -153,12 +164,23 @@ export default function Projects() {
             </p>
 
             <div style={{ display: 'flex', gap: '1.25rem', alignItems: 'center', flexWrap: 'wrap' }}>
+              {selected.liveUrl && (
+                <a
+                  href={selected.liveUrl}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="btn-solid"
+                >
+                  Open live app
+                  <ArrowUpRight size={15} />
+                </a>
+              )}
               {selected.githubUrl && (
                 <a
                   href={selected.githubUrl}
                   target="_blank"
                   rel="noreferrer"
-                  className="btn-solid"
+                  className={selected.liveUrl ? 'text-link' : 'btn-solid'}
                 >
                   Open repository
                   <ArrowUpRight size={15} />
